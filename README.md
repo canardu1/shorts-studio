@@ -2,7 +2,7 @@
 
 # 🎬 Shorts Studio
 
-[![Made by AtlasTech](https://img.shields.io/badge/Made%20by-AtlasTech-blue)](https://atlastech.it)
+[![Made by AtlasTech](https://img.shields.io/badge/Made%20by-AtlasTech-e5484d)](https://atlastech.it)
 
 **Turn long horizontal videos into finished vertical shorts —<br>on your own computer. No subscription, no upload, no cloud.**
 
